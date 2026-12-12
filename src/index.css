@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #FAF8F5;
+    color: #2C2825;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #2C2825;
+  }
+}
+
+@layer components {
+  .editorial-card {
+    @apply bg-white rounded-3xl border border-hairline shadow-editorial transition-all duration-200;
+  }
+
+  .editorial-card-interactive {
+    @apply editorial-card hover:-translate-y-[1px] hover:shadow-editorial-hover;
+  }
+
+  .botanical-btn-sage {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-sage text-alabaster font-sans text-body font-medium px-5 py-2.5 shadow-pill-sage transition-all duration-150 hover:bg-sage-hover active:scale-[0.98] disabled:bg-hairline disabled:text-taupe disabled:shadow-none disabled:cursor-not-allowed;
+  }
+
+  .botanical-btn-terracotta {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-terracotta text-alabaster font-sans text-body font-medium px-5 py-2.5 shadow-pill-terracotta transition-all duration-150 hover:bg-terracotta-hover active:scale-[0.98] disabled:bg-hairline disabled:text-taupe disabled:shadow-none disabled:cursor-not-allowed;
+  }
+
+  .botanical-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-transparent text-umber font-sans text-body font-medium px-4 py-2 transition-all duration-150 hover:bg-linen-hover hover:text-charcoal active:scale-[0.98];
+  }
+
+  .linen-nav-pill {
+    @apply inline-flex items-center gap-2 rounded-full px-4 py-2 text-body font-medium text-umber transition-all duration-150 hover:bg-linen-hover hover:text-charcoal;
+  }
+
+  .linen-nav-pill-active {
+    @apply inline-flex items-center gap-2 rounded-full px-4 py-2 text-body font-medium text-charcoal bg-white border border-hairline shadow-nav-pill;
+  }
+}
+
+/* Subtle warm scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFD8CE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C7BEB2;
+}
+
